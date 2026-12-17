@@ -7,6 +7,8 @@ BOARDS = {
     "12": ("📋 업데이트 노트", 0x10B981),
     "16": ("📺 인게임콘텐츠", 0x8B5CF6),
     "17": ("🛍️ 외관·상점 소식", 0xF59E0B),
+    "33": ("🎁 갤럭시 스토어 이벤트", 0xEC4899),
+    "34": ("🚧 경계 넘어 Beyond", 0x14B8A6),
 }
 WEBHOOK = os.environ["DISCORD_WEBHOOK_URL"]
 STATE = "state.json"
